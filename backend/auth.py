@@ -20,15 +20,14 @@ SECRET_KEY = os.getenv("JWT_SECRET_KEY")
 GOOGLE_CLIENT_ID = os.getenv("GOOGLE_CLIENT_ID", "")
 
 if not SECRET_KEY or len(SECRET_KEY) < 32:
-    raise RuntimeError("JWT_SECRET_KEY must be configured in the project .env file.")
+    raise RuntimeError("JWT_SECRET_KEY must be configured as an environment variable.")
 
 ALGORITHM = "HS256"
 ACCESS_TOKEN_MINUTES = 60
 
-engine = create_engine(
-    f"sqlite:///{BASE_DIR / 'auth.db'}",
-    connect_args={"check_same_thread": False}
-)
+DATABASE_URL = os.getenv("AUTH_DATABASE_URL", f"sqlite:///{BASE_DIR / 'auth.db'}")
+connect_args = {"check_same_thread": False} if DATABASE_URL.startswith("sqlite:") else {}
+engine = create_engine(DATABASE_URL, connect_args=connect_args)
 SessionLocal = sessionmaker(bind=engine, autoflush=False, expire_on_commit=False)
 password_hash = PasswordHash.recommended()
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="/auth/login")

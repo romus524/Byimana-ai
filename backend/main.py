@@ -1,4 +1,5 @@
 ﻿
+import os
 from pathlib import Path
 from typing import Any, Optional
 
@@ -80,12 +81,19 @@ app.include_router(auth_router)
 # 5. CONFIGURE CORS
 # =====================================
 
+allowed_origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173"
+]
+allowed_origins.extend(
+    origin.strip()
+    for origin in os.getenv("CORS_ALLOWED_ORIGINS", "").split(",")
+    if origin.strip()
+)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173"
-    ],
+    allow_origins=allowed_origins,
     allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$",
     allow_credentials=True,
     allow_methods=["*"],
