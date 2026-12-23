@@ -7,4 +7,5 @@ SQLAlchemy==2.1.10
 PyJWT==2.15.1
 python-dotenv==1.2.4
 google-auth==2.63.7
+requests==2.34.2
 pwdlib[argon2]==0.4.2
