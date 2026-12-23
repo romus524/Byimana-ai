@@ -1,0 +1,101 @@
+class_level,age,gender,s1_average,s2_average,s3_average,mathematics_score,english_score,physics_score,chemistry_score,biology_score,geography_score,history_score,computer_science_score,mock_exam_score,attendance_rate,homework_completion_rate,study_hours_per_week,learning_resources_access,teacher_support,parent_support,career_interest
+S3,15,Female,54.1,48.6,56.3,55.1,64.3,86.6,73.3,66.0,68.0,49.6,82.5,62.1,85.5,69.5,10.5,High,Medium,Medium,Medicine and Health
+S3,17,Female,67.5,61.5,65.1,52.7,77.4,86.7,68.9,80.8,64.6,70.5,37.1,63.7,87.1,74.6,12.3,Medium,High,Low,Engineering
+S3,15,Female,61.4,58.6,64.7,58.1,62.0,98.9,73.8,63.8,65.8,65.0,66.5,72.7,84.6,61.3,12.2,Medium,High,High,Engineering
+S3,14,Male,56.2,66.3,80.5,55.5,59.4,50.4,55.8,74.3,84.4,59.5,89.5,71.2,91.3,88.7,10.4,Medium,High,Medium,Medicine and Health
+S3,15,Male,50.2,54.4,41.7,57.6,62.6,40.9,67.1,44.1,68.3,78.0,53.6,64.1,85.7,90.3,11.2,High,Medium,High,Humanities
+S3,16,Female,87.5,85.0,83.3,74.8,60.4,44.5,38.9,69.2,86.7,72.5,87.6,69.3,90.2,64.7,9.0,Medium,Medium,Low,Humanities
+S3,18,Male,74.7,77.9,69.6,76.0,84.2,52.3,38.8,56.8,78.1,67.2,70.9,65.4,87.0,79.4,14.5,High,Low,High,Medicine and Health
+S3,15,Female,56.1,60.4,42.0,54.5,58.1,69.8,68.8,90.4,46.8,77.7,79.0,61.4,84.9,85.5,9.9,Medium,High,Medium,Environment and Geography
+S3,15,Male,92.3,81.2,84.4,50.9,66.4,80.0,67.5,85.4,51.9,74.8,79.9,78.9,86.7,66.8,7.8,Medium,High,Medium,Humanities
+S3,15,Male,65.4,55.2,61.9,71.6,65.1,81.2,67.0,61.1,80.7,58.4,60.8,60.2,92.3,59.9,9.7,Medium,High,High,Engineering
+S3,16,Female,66.3,62.3,57.0,85.6,72.0,84.2,61.5,80.9,76.8,57.1,70.4,57.3,96.5,95.0,6.5,Medium,Medium,High,Computing and Technology
+S3,16,Female,53.2,49.0,58.7,72.5,67.9,76.5,28.1,77.9,64.3,83.1,59.9,67.3,90.9,86.4,9.9,Medium,Medium,High,Medicine and Health
+S3,16,Male,76.3,71.1,66.9,79.8,80.8,65.2,87.1,65.9,77.2,69.3,65.6,76.4,93.6,70.6,10.2,Medium,High,High,Business and Economics
+S3,17,Male,54.3,58.2,53.4,65.7,65.9,75.3,50.7,76.3,87.0,62.2,71.8,64.8,91.7,87.2,11.3,High,Medium,High,Business and Economics
+S3,17,Female,65.6,69.8,68.1,56.4,76.1,68.8,57.7,70.0,73.0,55.0,73.1,70.7,96.8,89.8,8.7,Medium,High,Medium,Humanities
+S3,17,Male,60.5,57.4,56.2,73.2,66.5,68.7,64.5,75.7,68.8,67.4,100.0,71.8,90.4,76.3,15.1,Medium,Low,Low,Engineering
+S3,16,Female,78.2,85.1,84.8,56.2,74.3,81.9,57.2,53.4,84.1,74.0,68.1,76.7,90.0,80.7,11.1,High,Low,High,Medicine and Health
+S3,15,Female,43.5,47.8,41.3,81.5,90.5,58.5,70.0,74.8,57.2,56.1,70.7,63.6,83.4,79.2,13.5,Medium,Medium,Medium,Engineering
+S3,17,Female,45.0,46.5,59.6,44.0,82.7,66.2,88.0,63.2,51.7,50.3,70.1,64.3,81.8,69.7,11.6,Medium,Medium,Low,Computing and Technology
+S3,15,Female,41.9,49.1,48.7,52.4,88.4,57.3,80.3,74.5,58.8,58.0,52.1,67.2,83.7,41.0,13.3,Low,High,Medium,Environment and Geography
+S3,16,Male,44.9,47.3,48.4,69.2,74.0,67.3,46.3,57.5,67.3,85.1,62.6,70.2,97.5,55.5,8.3,Medium,Medium,High,Computing and Technology
+S3,17,Male,62.1,53.2,62.9,78.6,64.5,66.6,56.8,48.3,63.6,79.8,64.7,60.0,91.9,68.1,9.5,Medium,Medium,High,Computing and Technology
+S3,14,Male,82.6,86.6,89.7,79.0,85.8,62.4,75.7,72.8,64.1,62.6,57.5,75.0,86.9,92.0,17.5,Low,Medium,Low,Engineering
+S3,16,Female,56.9,51.8,60.0,57.5,53.5,90.8,75.3,68.9,72.1,68.7,84.3,67.4,83.3,68.7,17.9,High,Medium,Medium,Environment and Geography
+S3,16,Male,55.3,62.2,66.7,63.6,81.7,57.9,85.2,43.4,82.4,75.9,75.4,69.1,85.6,67.3,1.0,Medium,Medium,High,Medicine and Health
+S3,16,Male,71.2,74.8,89.9,71.1,54.7,87.3,69.9,52.5,54.2,50.7,68.6,69.7,96.6,87.0,12.2,Medium,Medium,High,Engineering
+S3,15,Male,70.3,58.6,63.5,78.4,46.0,71.9,47.5,96.7,76.1,65.0,65.6,72.4,93.9,69.5,9.0,Medium,Medium,High,Environment and Geography
+S3,16,Female,58.3,61.3,57.7,59.0,57.8,54.2,72.3,66.3,70.4,42.3,69.2,64.9,94.8,90.7,8.2,Medium,Medium,High,Engineering
+S3,15,Male,70.8,81.8,80.4,87.1,79.9,68.4,66.8,91.4,50.3,71.9,83.7,69.6,98.2,50.3,10.1,Low,Medium,Medium,Medicine and Health
+S3,15,Female,48.7,53.9,55.2,63.3,47.3,68.2,87.0,57.3,65.4,57.2,74.6,58.2,90.9,80.9,5.8,Medium,Medium,Medium,Engineering
+S3,17,Female,68.7,65.3,68.0,69.1,83.7,97.5,58.0,75.2,76.8,68.1,71.4,77.8,98.4,68.0,7.3,Medium,Medium,High,Medicine and Health
+S3,15,Male,68.0,77.0,80.6,75.5,47.6,67.0,45.5,85.3,65.0,65.1,83.7,74.3,85.7,70.7,11.5,High,Low,Medium,Engineering
+S3,17,Female,76.4,79.2,85.1,45.5,47.5,42.1,63.4,64.5,83.1,76.7,59.5,67.2,83.4,66.4,20.1,Low,High,Medium,Engineering
+S3,16,Male,54.8,63.0,68.1,82.5,67.3,53.7,63.9,70.4,58.4,62.6,51.1,61.4,84.2,89.3,2.5,Low,Low,Medium,Humanities
+S3,16,Female,60.1,62.7,56.5,65.4,93.9,44.0,79.0,46.9,51.2,79.7,68.6,62.9,93.6,75.3,14.3,High,Medium,Medium,Medicine and Health
+S3,17,Female,58.1,64.5,58.9,50.2,54.4,72.0,68.8,57.0,54.2,95.2,40.4,72.7,84.0,73.1,3.0,Low,Medium,Medium,Computing and Technology
+S3,17,Male,57.6,73.6,75.2,85.3,58.4,61.5,59.1,59.1,64.5,60.3,78.0,70.3,80.2,75.3,11.7,Medium,Medium,Medium,Business and Economics
+S3,18,Male,87.5,88.0,100.0,51.5,58.6,45.6,83.3,37.9,55.7,71.0,57.7,71.6,92.1,78.7,10.7,High,Medium,Medium,Computing and Technology
+S3,15,Male,91.8,100.0,100.0,83.9,69.4,57.5,77.7,51.9,83.3,51.3,52.8,79.1,97.2,55.8,6.2,Medium,High,Medium,Medicine and Health
+S3,16,Male,61.3,68.4,72.9,53.2,58.9,71.6,63.5,88.5,66.9,60.4,70.7,68.1,88.6,56.4,13.5,Low,Medium,High,Computing and Technology
+S3,15,Male,58.1,61.5,70.6,67.8,70.9,49.2,52.2,62.1,64.6,60.3,67.0,71.7,87.9,82.2,12.8,High,Low,High,Engineering
+S3,16,Female,70.3,77.9,83.4,46.0,52.7,81.0,80.7,73.4,60.7,53.5,75.7,80.1,96.4,75.3,11.5,Low,High,Medium,Environment and Geography
+S3,15,Male,63.5,63.6,63.5,66.8,60.6,59.8,55.1,78.2,62.4,70.4,78.8,71.5,94.4,74.3,9.8,Medium,High,High,Computing and Technology
+S3,14,Female,60.7,71.5,67.7,61.3,66.3,61.4,56.5,86.8,78.2,67.6,66.9,63.3,94.3,63.3,5.8,Medium,Medium,High,Engineering
+S3,15,Female,52.9,39.5,31.4,56.5,59.6,55.5,79.9,56.9,70.9,54.7,59.8,50.6,95.5,84.0,11.3,High,High,Medium,Medicine and Health
+S3,17,Female,68.2,69.7,63.9,75.6,82.1,66.0,53.4,80.1,66.8,64.0,54.0,62.6,91.2,68.8,7.6,Medium,Low,High,Computing and Technology
+S3,17,Female,62.1,67.3,60.1,54.8,73.3,100.0,65.5,74.0,75.9,76.1,52.1,67.4,87.5,83.9,8.7,Medium,Medium,Medium,Computing and Technology
+S3,17,Male,76.4,73.3,75.4,65.5,62.2,57.6,71.0,54.8,75.7,63.8,74.0,70.5,87.7,63.8,7.9,Medium,Low,Medium,Engineering
+S3,16,Female,66.6,76.3,81.0,41.1,60.4,59.1,85.9,87.5,42.8,87.3,70.0,73.5,96.9,74.3,13.1,Medium,Medium,Medium,Environment and Geography
+S3,15,Female,82.2,78.1,82.9,100.0,88.7,52.2,60.1,66.0,53.2,41.5,56.3,65.0,92.0,66.4,9.2,Medium,Medium,Medium,Humanities
+S3,15,Male,57.5,56.4,51.1,78.0,45.8,83.0,84.4,65.2,45.6,60.2,74.9,58.9,97.1,41.6,10.9,Low,Medium,Low,Environment and Geography
+S3,16,Male,60.0,61.7,58.1,71.8,62.2,54.5,81.2,74.6,75.5,57.5,82.3,73.2,79.1,66.9,4.4,High,Medium,Medium,Humanities
+S3,15,Female,64.4,75.3,65.7,49.1,49.7,65.5,77.6,50.7,86.5,50.9,57.4,49.0,96.0,68.9,8.0,Medium,Medium,Low,Environment and Geography
+S3,16,Male,59.0,57.1,50.9,71.8,72.7,51.2,67.7,67.5,60.4,70.1,68.4,61.9,92.3,89.5,5.2,Medium,Medium,High,Engineering
+S3,16,Male,70.0,68.3,76.4,56.6,83.7,76.7,58.4,45.2,62.0,64.4,79.2,66.2,86.5,77.3,8.5,Medium,Low,High,Humanities
+S3,16,Male,75.9,96.9,100.0,61.8,74.9,58.9,68.7,56.2,75.3,44.1,84.0,75.5,88.1,64.0,15.6,Medium,High,Medium,Business and Economics
+S3,16,Male,54.3,62.0,57.0,57.6,72.3,66.8,63.9,68.2,87.1,55.1,74.4,70.2,90.5,64.6,12.5,High,Medium,Medium,Medicine and Health
+S3,17,Female,56.0,52.6,49.2,59.1,42.1,65.9,81.6,72.0,54.4,51.4,78.0,67.8,96.2,52.0,12.5,High,High,Medium,Engineering
+S3,18,Male,56.2,53.7,65.5,68.9,83.7,56.5,59.1,80.4,75.9,41.9,69.8,72.0,90.4,77.1,14.1,Medium,Medium,Medium,Humanities
+S3,16,Male,74.0,69.7,70.8,32.8,69.3,65.4,82.8,76.1,55.5,57.7,65.6,65.6,95.5,75.6,10.6,High,Medium,High,Medicine and Health
+S3,14,Male,66.7,75.5,77.9,40.4,75.0,82.0,98.7,63.8,51.1,92.8,64.5,76.3,90.7,85.8,7.7,Medium,Low,Low,Engineering
+S3,15,Male,68.5,66.8,70.0,89.9,67.8,50.1,65.7,81.5,69.5,72.1,46.1,65.1,99.7,77.2,7.8,Low,Medium,Medium,Humanities
+S3,18,Male,53.5,71.5,72.1,45.5,85.2,60.3,55.2,39.3,63.2,67.1,73.0,64.8,92.4,89.8,6.2,Medium,Low,Low,Engineering
+S3,16,Female,82.9,78.3,88.3,52.0,63.8,78.9,52.6,78.7,57.0,70.6,64.5,72.8,96.4,80.3,4.7,Medium,High,High,Computing and Technology
+S3,16,Female,85.5,92.0,80.5,41.7,79.7,76.3,84.2,65.0,81.4,77.6,42.2,70.5,83.3,62.5,16.2,Low,Medium,Medium,Computing and Technology
+S3,15,Male,72.7,86.9,74.0,79.8,59.3,60.1,62.2,70.0,55.5,61.9,94.9,68.0,84.5,48.2,13.1,Medium,Medium,Medium,Computing and Technology
+S3,15,Female,69.9,69.5,64.1,88.3,60.7,53.8,58.1,59.9,92.2,80.2,57.4,59.9,77.7,75.9,5.5,High,Low,Medium,Humanities
+S3,18,Female,56.8,68.7,76.8,58.4,70.2,58.1,90.1,69.9,74.2,91.4,53.9,68.8,92.3,85.1,12.3,High,High,High,Computing and Technology
+S3,17,Female,75.3,84.1,86.9,60.0,96.6,67.4,50.5,70.5,74.0,85.7,74.3,77.6,94.1,93.4,7.2,Medium,Medium,Medium,Medicine and Health
+S3,16,Female,89.5,92.9,79.0,67.6,65.6,85.4,59.5,86.3,71.8,79.1,59.2,74.3,76.5,65.0,7.6,Medium,Low,Medium,Engineering
+S3,17,Male,81.0,79.7,73.1,84.0,87.5,64.0,71.3,60.2,82.9,83.9,71.0,70.9,85.9,74.7,14.4,Medium,High,Medium,Humanities
+S3,17,Female,43.7,42.7,52.2,59.2,62.3,69.3,54.8,67.6,70.4,34.3,70.2,60.1,93.0,97.0,9.2,High,High,Medium,Computing and Technology
+S3,15,Female,44.8,63.5,76.1,68.7,59.9,65.1,84.4,65.3,59.0,57.8,90.0,78.6,80.1,92.5,4.9,Low,Medium,High,Environment and Geography
+S3,15,Female,74.3,80.1,92.3,64.5,52.8,50.1,82.7,61.8,64.4,85.8,85.4,73.2,87.0,67.6,14.5,Medium,Medium,Low,Business and Economics
+S3,17,Male,74.4,75.8,72.3,89.1,100.0,79.1,74.9,93.7,99.0,66.1,67.3,74.4,87.9,90.2,8.6,Medium,Low,Medium,Engineering
+S3,16,Male,59.2,61.6,67.2,65.6,56.4,72.1,57.7,70.4,78.0,49.4,94.6,70.6,88.4,79.1,8.3,Medium,Medium,High,Engineering
+S3,17,Male,62.8,64.0,66.1,72.4,69.2,66.2,38.4,68.3,73.1,57.8,86.0,70.0,83.3,86.0,12.4,Medium,Medium,Low,Computing and Technology
+S3,16,Male,48.9,58.3,64.0,37.9,70.6,46.7,62.7,74.6,41.3,43.2,57.2,63.3,94.7,93.9,5.6,Medium,Medium,High,Medicine and Health
+S3,14,Female,61.3,53.0,49.5,55.1,63.8,84.7,78.6,54.2,70.4,66.4,62.5,65.5,95.0,66.5,15.3,High,High,High,Medicine and Health
+S3,16,Male,65.6,59.4,68.2,91.7,73.7,54.1,38.7,87.5,75.4,66.0,70.8,71.1,89.7,92.2,10.5,Medium,Low,Medium,Medicine and Health
+S3,17,Male,58.2,60.1,54.6,64.5,76.7,72.8,88.1,51.4,68.8,75.3,49.9,59.4,87.3,83.9,8.3,Medium,Medium,Low,Engineering
+S3,16,Female,60.5,58.2,59.0,65.3,86.6,84.9,69.8,81.4,78.3,54.8,77.3,64.2,96.9,46.5,3.9,Medium,Low,Medium,Engineering
+S3,16,Female,71.1,73.4,76.8,70.0,55.5,58.5,56.7,74.5,91.6,74.0,69.4,75.0,88.8,91.3,13.6,High,Low,High,Humanities
+S3,17,Female,45.0,50.0,55.7,92.9,77.1,88.1,72.2,75.2,83.6,82.7,71.3,75.5,90.8,75.1,12.2,High,Medium,Low,Computing and Technology
+S3,16,Female,81.2,86.5,100.0,43.3,43.4,74.7,49.9,77.6,67.2,58.5,61.0,75.4,90.2,90.4,9.4,Medium,Low,Medium,Medicine and Health
+S3,16,Male,55.6,70.9,75.5,88.5,50.4,92.3,80.0,79.6,70.9,50.2,50.9,71.2,93.2,66.0,5.2,Medium,Medium,Medium,Engineering
+S3,16,Female,56.1,63.5,66.2,97.4,53.8,52.6,67.8,66.8,40.7,64.6,78.9,67.0,92.5,98.6,4.7,Medium,High,High,Computing and Technology
+S3,15,Female,62.4,76.1,85.9,78.1,57.6,83.6,73.1,67.3,82.8,63.2,69.0,82.5,94.7,61.3,11.5,Medium,Low,High,Engineering
+S3,15,Male,75.5,77.8,80.9,67.8,72.8,33.3,61.1,58.5,63.0,59.4,74.2,51.1,80.2,81.9,13.8,High,Low,Low,Engineering
+S3,16,Female,58.2,65.1,70.2,100.0,55.9,81.3,44.2,60.3,51.1,67.0,73.6,70.6,71.4,91.1,11.4,Low,Medium,Low,Medicine and Health
+S3,16,Female,48.0,47.8,44.1,66.9,56.3,71.9,73.1,92.4,38.6,64.1,69.8,56.2,87.4,91.1,7.8,Medium,Medium,High,Computing and Technology
+S3,18,Female,62.7,58.3,53.5,75.1,69.8,62.7,51.4,59.7,69.3,74.6,47.9,63.7,97.0,84.8,9.8,Medium,Medium,Low,Business and Economics
+S3,16,Male,26.5,18.4,23.8,62.5,84.4,65.4,47.8,64.0,60.0,68.1,74.6,55.8,87.8,61.8,7.6,Medium,High,High,Engineering
+S3,15,Male,69.7,80.5,89.6,45.9,82.7,67.0,56.1,67.4,49.3,79.0,82.9,67.5,90.1,81.9,13.6,Medium,Low,Low,Engineering
+S3,15,Male,75.2,77.0,69.0,67.4,58.9,47.5,65.4,64.2,70.3,65.5,64.7,65.2,68.2,72.3,6.4,High,Low,Medium,Engineering
+S3,16,Female,79.4,83.4,88.0,64.1,64.1,85.8,71.3,69.7,74.3,56.7,65.3,81.6,82.3,40.6,9.4,Low,High,High,Environment and Geography
+S3,15,Female,55.2,60.3,52.2,52.8,52.4,59.2,69.8,88.3,72.1,60.6,79.2,67.7,86.9,89.9,7.7,Medium,Medium,Medium,Computing and Technology
+S3,16,Female,43.0,50.3,50.9,97.0,64.9,54.0,67.4,66.6,55.4,70.2,75.1,66.7,91.3,89.2,5.9,Medium,Medium,Medium,Engineering
+S3,18,Female,58.6,69.7,74.4,47.3,47.1,54.6,56.3,79.7,82.1,100.0,62.7,62.9,88.5,72.0,8.5,Medium,Medium,Medium,Medicine and Health
+S3,15,Female,49.9,53.9,56.7,41.1,62.9,78.5,48.1,63.9,81.5,71.6,75.1,63.0,85.2,75.8,5.6,High,Low,Low,Environment and Geography

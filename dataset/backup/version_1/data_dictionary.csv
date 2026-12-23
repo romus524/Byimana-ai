@@ -1,0 +1,49 @@
+file_name,column_name,data_type,description
+o_level_students.csv,student_id,string,Synthetic unique student identifier
+o_level_students.csv,academic_year,integer,Academic year represented by the record
+o_level_students.csv,class_level,category,Senior 3 cohort
+o_level_students.csv,age,integer,Synthetic age in years
+o_level_students.csv,gender,category,Female or Male
+o_level_students.csv,s1_average,decimal,"Overall Senior 1 average, 0-100"
+o_level_students.csv,s2_average,decimal,"Overall Senior 2 average, 0-100"
+o_level_students.csv,s3_average,decimal,"Overall Senior 3 average, 0-100"
+o_level_students.csv,mathematics_score,decimal,"Mathematics mark, 0-100"
+o_level_students.csv,english_score,decimal,"English mark, 0-100"
+o_level_students.csv,physics_score,decimal,"Physics mark, 0-100"
+o_level_students.csv,chemistry_score,decimal,"Chemistry mark, 0-100"
+o_level_students.csv,biology_score,decimal,"Biology mark, 0-100"
+o_level_students.csv,geography_score,decimal,"Geography mark, 0-100"
+o_level_students.csv,history_score,decimal,"History mark, 0-100"
+o_level_students.csv,computer_science_score,decimal,"Computer Science mark, 0-100"
+o_level_students.csv,mock_exam_score,decimal,"Senior 3 mock-exam mark, 0-100"
+o_level_students.csv,attendance_rate,decimal,"Attendance percentage, 0-100"
+o_level_students.csv,homework_completion_rate,decimal,"Homework completion percentage, 0-100"
+o_level_students.csv,study_hours_per_week,decimal,Estimated weekly study hours
+o_level_students.csv,learning_resources_access,category,"Low, Medium, or High"
+o_level_students.csv,teacher_support,category,"Low, Medium, or High"
+o_level_students.csv,parent_support,category,"Low, Medium, or High"
+o_level_students.csv,career_interest,category,Broad stated career-interest category
+o_level_students.csv,recommended_a_level_combination,category,Simulated classification target
+a_level_students.csv,student_id,string,Synthetic unique student identifier
+a_level_students.csv,academic_year,integer,Academic year represented by the record
+a_level_students.csv,class_level,category,Senior 6 cohort; S4 and S5 averages are historical
+a_level_students.csv,age,integer,Synthetic age in years
+a_level_students.csv,gender,category,Female or Male
+a_level_students.csv,a_level_combination,category,Demonstration combination category
+a_level_students.csv,s4_average,decimal,"Historical Senior 4 overall average, 0-100"
+a_level_students.csv,s5_average,decimal,"Historical Senior 5 overall average, 0-100"
+a_level_students.csv,s6_term_average,decimal,"Current Senior 6 term average, 0-100"
+a_level_students.csv,subject_1_score,decimal,"Mark in first combination subject, 0-100"
+a_level_students.csv,subject_2_score,decimal,"Mark in second combination subject, 0-100"
+a_level_students.csv,subject_3_score,decimal,"Mark in third combination subject, 0-100"
+a_level_students.csv,class_test_average,decimal,"Average class-test mark, 0-100"
+a_level_students.csv,midterm_exam_score,decimal,"Midterm examination mark, 0-100"
+a_level_students.csv,mock_exam_score,decimal,"Mock examination mark, 0-100"
+a_level_students.csv,attendance_rate,decimal,"Attendance percentage, 0-100"
+a_level_students.csv,homework_completion_rate,decimal,"Homework completion percentage, 0-100"
+a_level_students.csv,study_hours_per_week,decimal,Estimated weekly study hours
+a_level_students.csv,past_papers_per_month,integer,Past papers completed per month
+a_level_students.csv,learning_resources_access,category,"Low, Medium, or High"
+a_level_students.csv,teacher_support,category,"Low, Medium, or High"
+a_level_students.csv,parent_support,category,"Low, Medium, or High"
+a_level_students.csv,national_exam_success,integer,"Simulated binary target: 1=success, 0=not success"
